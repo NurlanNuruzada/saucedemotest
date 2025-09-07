@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: saucedemo.e2e.E2EOrderFlowTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.664 s -- in saucedemo.e2e.E2EOrderFlowTest

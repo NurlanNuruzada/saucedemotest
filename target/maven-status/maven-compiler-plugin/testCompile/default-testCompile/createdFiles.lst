@@ -1,0 +1,9 @@
+saucedemo/cart/CartTest.class
+saucedemo/e2e/E2EOrderFlowTest.class
+saucedemo/base/BaseTest.class
+saucedemo/common/TestResultGenerator.class
+saucedemo/login/LoginTest.class
+saucedemo/common/TestUtils.class
+saucedemo/common/TestConstants.class
+saucedemo/checkout/CheckoutTest.class
+saucedemo/common/TestResultGenerator$TestClassResult.class

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <java fork="true" classname="saucedemo.common.TestResultGenerator">
+      <classpath>
+        <path refid="maven.test.classpath" />
+      </classpath>
+    </java>
+  </target>
+</project>
